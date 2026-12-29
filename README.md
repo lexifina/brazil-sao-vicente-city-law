@@ -10,7 +10,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | Act | Versions |
 | --- | --- | ---: |
-| `lei-organica/` | Lei Orgânica do Município de São Vicente (1990), with SAPL history | 3 |
+| `constitution/lei-organica/` | Lei Orgânica do Município de São Vicente (1990), with SAPL history | 3 |
 | `lei-*/`, `lc-*/` | Municipal laws, as enacted: 203 split into article files and 53 in complete-text files | one each (256 laws) |
 
 **The Lei Orgânica with its history.** SAPL supplies a structured text for each recorded period of vigência. Each change is credited to the amendment SAPL names.
